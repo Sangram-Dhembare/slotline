@@ -1,0 +1,13 @@
+name: slotline_protocol
+description: Wire format encode/decode, addresses, constants, and typed errors for Slotline.
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  crypto: ^3.0.6
+
+dev_dependencies:
+  test: ^1.25.0
