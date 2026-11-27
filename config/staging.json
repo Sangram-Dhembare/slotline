@@ -1,0 +1,10 @@
+{
+  "CLUSTER": "devnet",
+  "RPC_URL": "https://api.devnet.solana.com",
+  "WS_URL": "wss://api.devnet.solana.com",
+  "RELAY_PROGRAM_ID": "",
+  "COMMITMENT": "confirmed",
+  "BATCH_MS": "200",
+  "LOG_LEVEL": "info",
+  "ALLOW_CLEARTEXT_LOCAL": "false"
+}

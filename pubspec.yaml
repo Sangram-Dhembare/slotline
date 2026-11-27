@@ -1,0 +1,13 @@
+name: slotline_workspace
+publish_to: none
+
+environment:
+  sdk: ^3.8.0
+
+workspace:
+  - app
+  - packages/slotline_protocol
+  - packages/slotline_crypto
+  - packages/slotline_solana
+  - packages/slotline_audio
+

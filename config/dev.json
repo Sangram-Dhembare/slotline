@@ -1,0 +1,10 @@
+{
+  "CLUSTER": "local",
+  "RPC_URL": "http://127.0.0.1:8899",
+  "WS_URL": "ws://127.0.0.1:8900",
+  "RELAY_PROGRAM_ID": "7A235mQSQhGDBPq8YAYdXiwWGBM1PkTLvqETABQ7qgSK",
+  "COMMITMENT": "confirmed",
+  "BATCH_MS": "200",
+  "LOG_LEVEL": "debug",
+  "ALLOW_CLEARTEXT_LOCAL": "true"
+}

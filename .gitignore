@@ -1,0 +1,37 @@
+# Dart and Flutter
+.dart_tool/
+.packages
+.pub-cache/
+build/
+coverage/
+
+# Flutter platform generated state
+*.iml
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-plugins/
+.idea/
+.vscode/
+
+# Local state and secrets
+.local/
+*.key
+*.pem
+*.json.key
+*keypair*.json
+programs/relay/*keypair*.json
+programs/relay/target/
+config/*keypair*.json
+
+# Rust
+target/
+**/target/
+
+# Root AI / internal spec markdowns and docs (keep only README.md)
+/AGENTS.md
+/FLUTTER_APP.md
+/LOCAL_DEV.md
+/ONCHAIN_PROGRAM.md
+/PROTOCOL.md
+/SECURITY.md
+/docs/
