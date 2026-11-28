@@ -394,4 +394,4 @@ Not claimed: replacing telecom, video on L1, low delay on L1, a finished securit
 
 ## 14. License and team
 
-License: **[MIT or your choice]** · Team: **[names, roles, contact]**
+License: **MIT** · Team: **Yash,Sangram**
