@@ -1,0 +1,15 @@
+name: slotline_crypto
+description: Handshake, key schedule, AEAD sealer, and contact cards for Slotline.
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  slotline_protocol:
+  cryptography: ^2.7.0
+  crypto: ^3.0.6
+
+dev_dependencies:
+  test: ^1.25.0

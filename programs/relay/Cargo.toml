@@ -1,0 +1,18 @@
+[package]
+name = "slotline-relay"
+version = "0.1.0"
+edition = "2021"
+description = "Stateless log emitter for Slotline: checks the signer, then logs the payload. Writes no accounts."
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+solana-program = "2.3.0"
+
+[dev-dependencies]
+rand = "0.8"
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))'] }
