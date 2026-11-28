@@ -1,0 +1,36 @@
+name: slotline_app
+description: Slotline Flutter VoIP phone app on Solana.
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  slotline_protocol:
+  slotline_crypto:
+  slotline_solana:
+  slotline_audio:
+  ffi: ^2.2.0
+  opus_flutter: ^3.0.3
+  flutter_bloc: ^8.1.3
+  bloc_concurrency: ^0.2.2
+  get_it: ^8.0.3
+  go_router: ^14.8.1
+  equatable: ^2.0.7
+  flutter_secure_storage: ^9.2.2
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^6.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  bloc_test: ^9.1.5
+  mocktail: ^1.0.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
