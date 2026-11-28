@@ -1,0 +1,13 @@
+name: slotline_audio
+description: Audio IO interfaces, Opus codec abstraction, adaptive jitter buffer, and audio batcher for Slotline.
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  slotline_protocol:
+
+dev_dependencies:
+  test: ^1.25.0
